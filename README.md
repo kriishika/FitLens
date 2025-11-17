@@ -1,4 +1,4 @@
-# Early Detection and Prevention of Obesity: BC2406 Analytics I Group Project
+# Early Detection and Prevention of Obesity: Analytics Group Project
 
 ## Project Overview
 
@@ -16,7 +16,6 @@ This project applies data analytics to identify key lifestyle, dietary, and demo
 - FitLens Application Concept
 - Results
 - Installation & Usage Instructions
-- Team
 - References
 
 ---
